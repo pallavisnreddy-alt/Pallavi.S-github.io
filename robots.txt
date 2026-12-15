@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pallavisnreddy-alt.github.io/Pallavi.S-github.io/sitemap.xml
